@@ -66,7 +66,7 @@ A food delivery web application that allows users to browse food items, manage t
 **Tech Stack:**
 Python • Django • Django REST Framework • MySQL • HTML • CSS • JavaScript
 
-🔗 [View Project](https://github.com/priyankaacharya843-ops)
+🔗 [View Project](priyankaacharya843-ops/DoorDine-Food-Ordering-Web-Application)
 
 ---
 
